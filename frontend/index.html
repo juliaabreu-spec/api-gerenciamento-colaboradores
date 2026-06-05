@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Colaboradores</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <h1>Cadastro de Colaboradores</h1>
+
+    <form id="formulario">
+
+        <input type="text" id="nome" placeholder="Nome Completo" required>
+
+        <input type="number" id="idade" placeholder="Idade" required>
+
+        <input type="text" id="cargo" placeholder="Cargo" required>
+
+        <input type="number" id="salario" placeholder="Salário" required>
+
+        <input type="number" id="tempo" placeholder="Tempo de Empresa" required>
+
+        <input type="date" id="admissao" required>
+
+        <input type="text" id="setor" placeholder="Setor" required>
+
+        <select id="status">
+            <option value="Ativo">Ativo</option>
+            <option value="Inativo">Inativo</option>
+        </select>
+
+        <button type="submit">
+            Cadastrar
+        </button>
+
+    </form>
+
+    <h2>Lista de Colaboradores</h2>
+
+    <ul id="lista"></ul>
+
+    <script src="../js/script.js"></script>
+
+</body>
+</html>
